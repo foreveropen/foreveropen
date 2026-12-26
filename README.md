@@ -33,4 +33,4 @@
 
 - GitHub：[@foreveropen](https://github.com/foreveropen)
 - 主页：[foreveropen.github.io](https://foreveropen.github.io/)
-- Email：`你的邮箱`
+- Email：`watercooking@qq.com`
